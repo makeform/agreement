@@ -7,9 +7,11 @@ module.exports =
     i18n:
       "en":
         "未勾選": "not checked"
+        "已勾選": "checked"
         "open": "Open this document in new window"
       "zh-TW":
         "未勾選": "未勾選"
+        "已勾選": "已勾選"
         "open": "在新視窗開啟此文件"
   init: (opt) ->
     opt.pubsub.on \inited, (o = {}) ~> @ <<< o
@@ -102,4 +104,5 @@ mod = ({root, manager, ctx, data, parent, t, i18n}) ->
   render: -> @mod.child.view.render!
   is-empty: (v) -> !v
   content: (v) -> !!v
+  export: -> [{uid: "", path: [], sort-key: [], value: if @value! => t("已勾選") else ''}]
 
