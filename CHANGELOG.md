@@ -1,5 +1,11 @@
 # Change Logs
 
+## v2.1.3
+
+ - `export`: `已勾選` ( i18n ) when checked
+ - upgrade `@plotdb/srcbuild` and `fedep` ( npm audit: no high / critical left )
+
+
 ## v2.1.2
 
  - move `@plotdb/srcbuild` to devDependencies
